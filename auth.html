@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Вход и регистрация — LinkStory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">LinkStory</a>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О проекте</a>
+      <a href="auth.html">Войти / Регистрация</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="site-main">
+  <section class="container auth-page">
+    <h1>Вход и регистрация</h1>
+    <p class="auth-intro">
+      Анонимные истории можно публиковать и без регистрации.  
+      Регистрация нужна тем, кто хочет делиться под своим именем
+      и следить за своими историями.
+    </p>
+
+    <div class="auth-columns">
+      <section class="auth-block">
+        <h2>Вход</h2>
+        <form class="auth-form" action="#" method="post">
+          <div class="form-row">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" name="email" required>
+          </div>
+          <div class="form-row">
+            <label for="login-password">Пароль</label>
+            <input type="password" id="login-password" name="password" required>
+          </div>
+          <button type="submit" class="btn-primary">Войти (демо)</button>
+          <p class="form-note">
+            Вход сейчас демонстрационный - вдальнейшем будет проверка данных на сервере.
+          </p>
+        </form>
+      </section>
+
+      <section class="auth-block">
+        <h2>Регистрация</h2>
+        <form class="auth-form" action="#" method="post">
+          <div class="form-row">
+            <label for="reg-name">Имя или псевдоним</label>
+            <input type="text" id="reg-name" name="name" required>
+          </div>
+          <div class="form-row">
+            <label for="reg-email">Email</label>
+            <input type="email" id="reg-email" name="email" required>
+          </div>
+          <div class="form-row">
+            <label for="reg-password">Пароль</label>
+            <input type="password" id="reg-password" name="password" required>
+          </div>
+          <div class="form-row">
+            <label for="reg-password-repeat">Повторите пароль</label>
+            <input type="password" id="reg-password-repeat" name="password_repeat" required>
+          </div>
+          <div class="form-row form-row-inline">
+            <label class="checkbox-label">
+              <input type="checkbox" name="agree" required>
+              Я согласен(а) с обработкой персональных данных
+            </label>
+          </div>
+          <button type="submit" class="btn-primary">Создать аккаунт (демо)</button>
+          <p class="form-note">
+          </p>
+        </form>
+      </section>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2025 LinkStory — истории, которые соединяют людей.</p>
+    <a href="#" class="footer-link" id="privacy-link">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<div class="modal" id="privacy-modal" hidden>
+  <div class="modal-dialog">
+    <button class="modal-close" id="privacy-close">×</button>
+    <div id="privacy-content"></div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

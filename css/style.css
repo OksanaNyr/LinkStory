@@ -1,0 +1,1971 @@
+/* ===== БАЗА ===== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-main {
+  padding-bottom: 48px;
+}
+
+/* ===== ШАПКА ===== */
+
+.site-header {
+  background: #000;
+  color: #fff;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  gap: 16px;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  font-size: 18px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: inherit;
+}
+
+.main-nav a {
+  margin-left: 24px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
+}
+
+.main-nav a:first-child {
+  margin-left: 0;
+}
+
+.main-nav a:hover {
+  opacity: 1;
+}
+
+/* ===== HERO / ЦИТАТА ===== */
+
+.hero {
+  background: #ffffff;
+  margin-top: 24px;
+  padding: 32px 24px;
+  border-radius: 4px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.04);
+}
+
+.hero-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #888;
+  margin: 0 0 8px;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.hero-text {
+  margin: 0;
+  max-width: 620px;
+  color: #444;
+}
+
+/* ===== КАТЕГОРИИ ===== */
+
+.categories {
+  margin-top: 32px;
+}
+
+.categories h2 {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.categories-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.category-btn {
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.category-btn.is-active,
+.category-btn:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+/* ===== ЛЕНТА ИСТОРИЙ ===== */
+
+.stories {
+  margin-top: 32px;
+}
+
+.stories h2 {
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+
+.story-card {
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 18px 18px 20px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.04);
+  margin-bottom: 16px;
+}
+
+.story-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.story-tag {
+  font-weight: 600;
+}
+
+.story-author {
+  font-style: italic;
+}
+
+.story-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.story-excerpt {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: #444;
+}
+
+.story-link {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.story-link::after {
+  content: " →";
+}
+
+/* сетка карточек на больших экранах */
+@media (min-width: 900px) {
+  .stories {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .stories h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+  }
+
+  .story-card {
+    margin-bottom: 0;
+  }
+}
+
+/* ===== ФОРМА НОВОЙ ИСТОРИИ (чёрный блок типа секции Newsletter) ===== */
+
+.new-story {
+  margin-top: 48px;
+  padding: 32px 16px 28px;
+  background: #111111;
+  color: #ffffff;
+  border-radius: 4px;
+}
+
+.new-story h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.new-story-text {
+  margin: 0 0 16px;
+  max-width: 640px;
+}
+
+.new-story-form {
+  max-width: 640px;
+}
+
+.form-row {
+  margin-bottom: 14px;
+}
+
+.form-row label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 3px;
+  border: 1px solid #cccccc;
+  font: inherit;
+  background: #ffffff;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-row-inline .checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.btn-primary {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 3px;
+  background: #ff4b4b; /* акцентный цвет – можно поменять */
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #e53939;
+}
+
+.form-note {
+  font-size: 12px;
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.comment-form .form-note,
+.auth-form .form-note,
+.about-page .form-note {
+  color: #666666;
+}
+
+/* ===== СТРАНИЦА ИСТОРИИ (post.html) ===== */
+
+.story-page {
+  margin-top: 32px;
+  padding: 24px 16px 32px;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.04);
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 16px;
+}
+
+.story-header .story-tag {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #777;
+}
+
+.story-header h1 {
+  margin: 8px 0 12px;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.story-header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 13px;
+  color: #555;
+}
+
+.story-content {
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+.story-content p {
+  margin: 0 0 12px;
+}
+
+.story-content ul {
+  margin: 0 0 12px 20px;
+}
+
+.related-stories {
+  margin-top: 24px;
+}
+
+.related-stories h2 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.related-stories ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.related-stories li {
+  margin-bottom: 4px;
+}
+
+/* ===== КОММЕНТАРИИ ===== */
+
+.comments {
+  margin-top: 32px;
+}
+
+.comments h2 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.comment-list {
+  margin-bottom: 24px;
+}
+
+.comment {
+  padding: 12px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.comment-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.comment-author {
+  font-weight: 600;
+}
+
+.comment-text {
+  font-size: 14px;
+  margin: 0;
+}
+
+.comment-form h3 {
+  margin: 0 0 8px;
+}
+
+/* ===== AUTH (auth.html) ===== */
+
+.auth-page {
+  margin-top: 32px;
+  padding: 24px 16px 32px;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.04);
+}
+
+.auth-page h1 {
+  margin: 0 0 8px;
+}
+
+.auth-intro {
+  max-width: 620px;
+  margin: 0 0 24px;
+  color: #444;
+}
+
+.auth-columns {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.auth-block h2 {
+  margin: 0 0 12px;
+}
+
+.auth-form .form-note {
+  margin-top: 8px;
+}
+
+@media (min-width: 768px) {
+  .auth-columns {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .auth-block {
+    flex: 1;
+    padding: 16px 24px 20px;
+    border-radius: 4px;
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+  }
+}
+
+/* ===== ABOUT (about.html) ===== */
+
+.about-page {
+  margin-top: 32px;
+  padding: 24px 16px 32px;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.04);
+}
+
+.about-page h1 {
+  margin: 0 0 16px;
+}
+
+.about-page h2 {
+  margin: 24px 0 10px;
+  font-size: 18px;
+}
+
+.about-page p {
+  margin: 0 0 12px;
+}
+
+.about-page ul {
+  margin: 0 0 12px 20px;
+}
+
+.about-contact {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #eeeeee;
+}
+
+/* ===== ПОДВАЛ ===== */
+
+.site-footer {
+  border-top: 1px solid #dddddd;
+  padding: 24px 0 32px;
+  margin-top: 48px;
+  background: #ffffff;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  gap: 16px;
+}
+
+.footer-link {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+/* ===== АДАПТИВ ===== */
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main-nav a {
+    margin-left: 0;
+    margin-right: 16px;
+  }
+
+  .hero,
+  .new-story,
+  .story-page,
+  .auth-page,
+  .about-page {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ===== МОДАЛЬНОЕ ОКНО ДЛЯ ПОЛИТИКИ ===== */
+
+#privacy-modal[hidden] {
+  display: none;
+}
+
+#privacy-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+  z-index: 1000;
+}
+
+.modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 820px;
+  max-height: calc(100vh - 80px);
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+  padding: 24px 24px 28px;
+  overflow: auto;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  color: #555;
+}
+
+.modal-close:hover {
+  color: #000;
+}
+
+/* ===== СЕКЦИЯ С ТЕКСТОМ ПОЛИТИКИ ===== */
+
+.privacy {
+  font-size: 14px;
+  color: #222;
+}
+
+.privacy h1 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.privacy h2 {
+  margin: 20px 0 8px;
+  font-size: 16px;
+}
+
+.privacy p {
+  margin: 0 0 8px;
+}
+
+.privacy ul {
+  margin: 0 0 8px 20px;
+  padding: 0;
+}
+
+.privacy li {
+  margin-bottom: 4px;
+}
+
+.privacy a {
+  color: #0077ff;
+}
+
+.privacy a:hover {
+  text-decoration: underline;
+}
+
+/* чтобы в модалке текст не прилипал к краям на мобильных */
+@media (max-width: 600px) {
+  .modal-dialog {
+    padding: 18px 16px 20px;
+  }
+
+  .privacy {
+    font-size: 13px;
+  }
+
+  .privacy h1 {
+    font-size: 18px;
+  }
+
+  .privacy h2 {
+    font-size: 15px;
+  }
+}
+.story-card.is-collapsed {
+  display: none;
+}
+
+.stories-actions {
+  margin-top: 16px;
+  text-align: left; /* прижимаем кнопку к левому краю контейнера */
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: #f5f5f5;
+}
+
+.intro {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.intro-text {
+  max-width: 680px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.mood-quote {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* маленький, ненавязчивый заголовок над цитатой */
+.mood-quote-label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+/* сама цитата — главная звезда блока */
+.mood-quote-box {
+  max-width: 720px;
+  margin: 0 auto 12px;
+}
+
+#mood-quote-text {
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+#mood-quote-author {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #666;
+}
+
+#mood-quote-btn {
+  margin-top: 8px;
+}
+
+.hero-banner-kicker {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.hero-banner-title {
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+.hero-banner-tagline {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 520px;
+}
+
+/* адаптация под мобилку */
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: 56px 0 40px;
+  }
+
+  .hero-banner-title {
+    font-size: 24px;
+  }
+
+  .hero-banner-tagline {
+    font-size: 14px;
+    max-width: 100%;
+  }
+}
+
+.hero-banner {
+  position: relative;
+  padding: 48x 0;
+  min-height: 40vh;
+  background-image:
+    /* сверху почти прозрачный, внизу только лёгкое затемнение */
+    linear-gradient(to bottom, rgba(0,0,0,0.10), rgba(0,0,0,0.45)),
+    url("../img/forest.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+
+.hero-banner-inner {
+  position: relative;
+  z-index: 1; /* текст и кнопка выше снега */
+}
+
+.hero-banner-title {
+  font-family: "PT Serif", "Times New Roman", serif;
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.hero-banner-subtitle {
+  font-family: "PT Sans", Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  color: #1c1c1c;
+}
+
+.hero-banner-title {
+  font-family: "PT Serif", "Times New Roman", serif; /* ТОЛЬКО заголовок LinkStory */
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin: 0 0 10px;
+}
+
+.hero-banner-subtitle {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.mood-quote-inner {
+  display: flex;
+  justify-content: flex-end; /* сдвигаем контент вправо, как у них */
+}
+
+.mood-quote-content {
+  max-width: 560px;      /* ширина колонки как у них */
+  text-align: left;      /* текст выравниваем по левому краю */
+}
+
+/* заголовок "Цитата настроения" */
+.mood-quote-heading {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+/* сама цитата */
+.mood-quote-text {
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 8px;
+}
+
+/* автор */
+.mood-quote-author {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 16px;
+}
+
+/* кнопка под текстом */
+.mood-quote-btn {
+  /* btn-primary уже задаёт фон/скругление, а тут можем чуть поправить отступы */
+  margin-top: 4px;
+}
+
+/* Адаптация под мобильные: делаем контент по центру и на всю ширину */
+@media (max-width: 768px) {
+  .mood-quote-inner {
+    justify-content: center;
+  }
+
+  .mood-quote-content {
+    max-width: 100%;
+  }
+
+  .mood-quote-banner {
+    padding: 48px 0;
+  }
+}
+
+.mood-quote-banner {
+  position: relative; /* важно для псевдо-элемента */
+  padding: 72px 0;
+  background-image:
+    linear-gradient(to right, rgba(0,0,0,0.65), rgba(0,0,0,0.3)),
+    url("../img/shish.jpg"); /* картинка с шишками и снегом */
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+  overflow: hidden; /* чтобы снежинки не торчали за края */
+}
+
+/* Блок с цитатой — ВАЖНО: оставить position: relative и overflow: hidden */
+.mood-quote-banner {
+  position: relative;
+  padding: 72px 0;
+  background-image:
+    linear-gradient(to right, rgba(0,0,0,0.65), rgba(0,0,0,0.3)),
+    url("../img/shish.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+  overflow: hidden; /* чтобы "снег" не торчал за края */
+}
+
+/* Первый слой — немного крупных хлопьев */
+.mood-quote-banner::before {
+  content: "";
+  position: absolute;
+  inset: -50px 0 0 0;
+  pointer-events: none;
+  z-index: 0;
+
+  background-image: radial-gradient(circle,
+    rgba(255, 255, 255, 0.75) 0,
+    rgba(255, 255, 255, 0.75) 2px,
+    transparent 3px
+  );
+
+  /* большие "клетки", чтобы хлопьев было мало */
+  background-size: 220px 220px;
+  background-repeat: repeat;
+
+  animation: snow-layer-1 26s linear infinite;
+  opacity: 0.5; /* если всё равно много — можно снизить до 0.3 */
+}
+
+/* Снег и в hero, и в блоке с цитатой */
+.mood-quote-banner::before,
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  inset: -50px 0 0 0;
+  pointer-events: none;
+  z-index: 0;
+
+  background-image: radial-gradient(circle,
+    rgba(255, 255, 255, 0.75) 0,
+    rgba(255, 255, 255, 0.75) 2px,
+    transparent 3px
+  );
+  background-size: 220px 220px;
+  background-repeat: repeat;
+  animation: snow-layer-1 26s linear infinite;
+  opacity: 0.5;
+}
+
+.mood-quote-banner::after,
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  inset: -50px 0 0 0;
+  pointer-events: none;
+  z-index: 0;
+
+  background-image: radial-gradient(circle,
+    rgba(255, 255, 255, 0.6) 0,
+    rgba(255, 255, 255, 0.6) 1.5px,
+    transparent 3px
+  );
+  background-size: 260px 260px;
+  background-repeat: repeat;
+  animation: snow-layer-2 38s linear infinite;
+  opacity: 0.4;
+}
+
+
+/* Анимация: просто медленно сдвигаем фон вниз */
+@keyframes snow-layer-1 {
+  from {
+    background-position: 0 -100px;
+  }
+  to {
+    background-position: 0 600px;
+  }
+}
+
+@keyframes snow-layer-2 {
+  from {
+    background-position: 0 -200px;
+  }
+  to {
+    background-position: 0 600px;
+  }
+}
+
+
+.mood-quote-inner {
+  display: flex;
+  justify-content: flex-start; /* сдвигаем контент вправо, как на ISSEP */
+  position: relative;
+  z-index: 1; /* текст и кнопка выше слоя со снегом */
+}
+
+
+.mood-quote-content {
+  max-width: 560px;
+  text-align: left;
+}
+
+/* заголовок "Цитата настроения" */
+.mood-quote-heading {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;    /* чуть разрядки, как лейбл */
+  text-transform: uppercase; /* мелкие аккуратные капсы */
+  opacity: 0.8;
+  margin: 0 0 10px;
+}
+
+
+/* сама цитата */
+.mood-quote-text {
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 8px;
+}
+
+/* автор */
+.mood-quote-author {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  margin: 0 0 16px;
+}
+
+/* кнопка под текстом */
+.mood-quote-btn {
+  margin-top: 4px;
+}
+
+/* адаптация под мобильные */
+@media (max-width: 768px) {
+  .mood-quote-banner {
+    padding: 48px 0;
+    background-attachment: scroll; /* на мобилках без fixed, чтобы не глючило */
+  }
+
+  .mood-quote-inner {
+    justify-content: center;
+  }
+
+  .mood-quote-content {
+    max-width: 100%;
+  }
+}
+
+.news-block {
+  margin: 40px 0;
+}
+
+.news-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.news-heading {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Список карточек */
+.news-list {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;        /* лёгкий "карусельный" эффект на узких экранах */
+  padding-bottom: 4px;
+}
+
+/* Одна карточка новости */
+.news-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+  overflow: hidden;
+  flex: 0 0 32%;           /* три карточки в строку на широком экране */
+  min-width: 260px;        /* чтобы не схлопывались, если экран уже */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Картинка сверху */
+.news-thumb {
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+
+/* фиксируем соотношение сторон как у них (примерно 3:2) */
+.news-thumb::before {
+  content: "";
+  display: block;
+  padding-bottom: 66.6667%; /* 2/3 = 0.666... */
+}
+
+.news-thumb img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Текстовая часть */
+.news-content {
+  padding: 12px 14px 16px;
+}
+
+.news-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.news-excerpt {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  color: #444;
+}
+
+/* Адаптация под мобильный: карточки одна под другой */
+@media (max-width: 768px) {
+  .news-list {
+    flex-direction: column;
+    overflow-x: visible;
+  }
+
+  .news-card {
+    flex: 1 1 auto;
+    min-width: auto;
+  }
+}
+
+/* 🔧 Компактный блок новостей */
+.news-block {
+  margin-top: 16px;   /* было 40px или больше — делаем ближе к верхнему блоку */
+  margin-bottom: 24px;
+}
+
+.news-heading {
+  font-size: 20px;
+  margin-bottom: 6px; /* заголовок ближе к карточкам */
+}
+
+.news-list {
+  gap: 12px;          /* меньше расстояние между карточками */
+}
+
+/* 🔧 Компактные карточки новостей */
+.news-card {
+  padding: 0;                       /* убираем лишнюю "пухлость" вокруг */
+  border-radius: 12px;
+}
+
+/* картинка пониже — чуть больше "баннер", чем большой блок */
+.news-thumb::before {
+  padding-bottom: 56.25%;           /* было 66.66% — теперь ближе к 16:9 */
+}
+
+.news-content {
+  padding: 10px 12px 12px;          /* текст "сжат" внутри */
+}
+
+.news-title {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.news-excerpt {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Поджимаем отступ между hero и новостями */
+.hero-banner {
+  margin-bottom: 10px;  /* было 32px — делаем компактнее */
+}
+
+.news-block {
+  margin-top: 8px;      /* если стояло 16–40px — ещё чуть ближе */
+}
+
+/* Базовая ссылка во футере (если нужно освежить) */
+.footer-link {
+  font-size: 13px;
+  color: #666;
+  text-decoration: none;
+}
+
+/* Акцент именно для политики конфиденциальности */
+.footer-link--privacy {
+  position: relative;
+  font-weight: 500;
+  color: #c0353d;      /* мягкий акцентный цвет, не такой кричащий как кнопка */
+  padding-bottom: 2px;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+/* Базовая ссылка во футере */
+.footer-link {
+  font-size: 13px;
+  color: #666;
+  text-decoration: none;
+}
+
+/* Акцентная "Политика конфиденциальности" — гибрид вариантов 4 + 5 */
+.footer-link--privacy {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #c0353d;               /* акцентный цвет */
+  padding: 2px 0;
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease,
+    letter-spacing 0.2s ease;
+}
+
+/* Точка-индикатор справа от текста */
+.footer-link--privacy::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(192, 53, 61, 0.35);
+
+  transform: scale(1);
+  transform-origin: center;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+/* Hover/focus: текст "дышит", точка оживает, подчёркивание проявляется */
+.footer-link--privacy:hover,
+.footer-link--privacy:focus-visible {
+  color: #a02732;
+  letter-spacing: 0.04em;        /* чуть увеличиваем межбуквенный интервал */
+  transform: translateY(-1px) scale(1.02);
+}
+
+.footer-link--privacy:hover::after,
+.footer-link--privacy:focus-visible::after {
+  transform: scale(1.4);         /* точка становится чуть крупнее */
+  background: rgba(192, 53, 61, 0.9);
+}
+
+.footer-link--privacy:hover::before,
+.footer-link--privacy:focus-visible::before {
+  opacity: 1;
+  transform: scaleX(1);          /* подчёркивание "раскрывается" */
+}
+
+/* Точки-слайдер для "Цитаты настроения" */
+.mood-quote-dots {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.mood-quote-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* Активная точка */
+.mood-quote-dot.is-active {
+  background: #ffffff;
+  border-color: #ffffff;
+  transform: scale(1.15);
+}
+
+/* Ховер (по желанию) */
+.mood-quote-dot:hover {
+  border-color: #ffffff;
+}
+
+.mood-quote-content {
+  display: flex;
+  flex-direction: column;   /* всё друг под другом: текст, автор, кнопка, точки */
+  align-items: flex-start;  /* выравнивание по левой линии — как сейчас у текста */
+  gap: 12px;                /* аккуратный вертикальный шаг между элементами */
+}
+
+/* Слайдер "Цитата настроения" с фоновыми картинками */
+.mood-quote-banner {
+  position: relative;
+  padding: 32px 0;      /* можно 24–40, если хочешь больше воздуха */
+  background: transparent; /* убираем чёрную подложку */
+  margin-bottom: 32px;
+}
+
+.mood-quote-slider {
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+/* Лента слайдов */
+.mood-quote-track {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+/* Каждый слайд – на всю ширину */
+.mood-quote-slide {
+  flex: 0 0 100%;
+  min-height: 260px;
+  position: relative;
+  color: #fff;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Затемняющий градиент поверх картинки для читабельности текста */
+.mood-quote-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.6),
+    rgba(0, 0, 0, 0.35)
+  );
+}
+
+/* Содержимое слайда */
+.mood-quote-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+  padding: 32px 32px 40px;
+}
+
+.mood-quote-label {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.mood-quote-text {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.mood-quote-author {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Кнопки управления слайдером */
+.mood-quote-controls {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Стрелки */
+.slider-arrow {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  color: #fff;
+  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.slider-arrow:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.8);
+  transform: translateY(-1px);
+}
+
+/* Делаем кнопку "Сменить настроение" главным акцентом */
+.mood-quote-controls .btn-primary {
+  font-size: 13px;
+  padding: 8px 18px;
+}
+
+/* Точки под слайдером */
+.mood-quote-dots {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+.mood-quote-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.mood-quote-dot.is-active {
+  background: #ffffff;
+  border-color: #ffffff;
+  transform: scale(1.15);
+}
+
+.mood-quote-dot:hover {
+  border-color: #ffffff;
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 768px) {
+  .mood-quote-inner {
+    padding: 24px 20px 28px;
+    max-width: 100%;
+  }
+
+  .mood-quote-text {
+    font-size: 18px;
+  }
+
+  .mood-quote-controls {
+    justify-content: flex-start;
+  }
+}
+
+.mood-quote-slider {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+/* Лента слайдов: по одному слайду на экран */
+.mood-quote-track {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+/* Каждый слайд на 100% ширины */
+.mood-quote-slide {
+  flex: 0 0 100%;
+  min-height: 260px;
+  position: relative;
+  color: #fff;
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+/* Затемнение поверх фоновой картинки */
+.mood-quote-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.6),
+    rgba(0, 0, 0, 0.35)
+  );
+}
+
+/* Контент внутри слайда */
+.mood-quote-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+  padding: 32px 32px 40px;
+}
+
+.mood-quote-label {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.mood-quote-text {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.mood-quote-author {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Стрелки по бокам слайдера */
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.slider-arrow--left {
+  left: 24px;
+}
+
+.slider-arrow--right {
+  right: 24px;
+}
+
+.slider-arrow:hover {
+  background: rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.9);
+  transform: translateY(-50%) translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Кнопка "Сменить настроение" под слайдером */
+.mood-quote-controls {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-start; /* можно center, если хочешь по центру */
+}
+
+.mood-quote-controls .btn-primary {
+  font-size: 13px;
+  padding: 8px 18px;
+}
+
+/* Точки под слайдером */
+.mood-quote-dots {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+.mood-quote-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.mood-quote-dot.is-active {
+  background: #ffffff;
+  border-color: #ffffff;
+  transform: scale(1.15);
+}
+
+.mood-quote-dot:hover {
+  border-color: #ffffff;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+  .mood-quote-banner {
+    padding: 32px 0;
+  }
+
+  .mood-quote-inner {
+    padding: 24px 20px 28px;
+    max-width: 100%;
+  }
+
+  .mood-quote-text {
+    font-size: 18px;
+  }
+
+  .slider-arrow {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+}
+
+.mood-quote-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+  padding: 24px 32px 32px; /* чуть ближе к верхнему краю */
+}
+
+/* "Цитата настроения" — мелко, аккуратно, сверху слева */
+.mood-quote-label {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin: 0 0 6px 0;
+}
+
+/* Сама цитата — чуть правее и ниже, как бы "под ней сбоку" */
+.mood-quote-text {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0;
+  margin-left: 10px;        /* лёгкий сдвиг вправо */
+}
+
+.mood-quote-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(...),
+    radial-gradient(...),
+    radial-gradient(...);
+  background-size: ...;
+  animation: snow-fall 40s linear infinite;
+  opacity: 0.5;
+}
+
+.mood-quote-dots {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+/* Пассивная точка – серая на белом фоне */
+.mood-quote-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid #c4c4c4;
+  background: #f3f3f3;
+  padding: 0;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* Активная – красная, как акцент сайта (подставь свой цвет, как у кнопки) */
+.mood-quote-dot.is-active {
+  background: #ff4b4b;      /* возьми тот же цвет, что у .btn-primary */
+  border-color: #ff4b4b;
+  transform: scale(1.15);
+}
+
+.mood-quote-dot:hover {
+  border-color: #ff4b4b;
+}
+
+.title-main {
+  font-family: 'Dancing Script', cursive;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+
+/* Можно чуть уменьшить на мобилке */
+@media (max-width: 768px) {
+  .news-title {
+    font-size: 26px;
+  }
+}
+
+.section-title-script {
+  font-family: 'Dancing Script', cursive;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* На мобилке чуть поменьше */
+@media (max-width: 768px) {
+  .section-title-script {
+    font-size: 26px;
+  }
+}
+
+/* Сетка новостей */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch; /* чтобы карточки стали одной высоты */
+}
+
+/* Карточка новости */
+.news-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* Картинка новости — фиксированная пропорция, как у слайдера */
+.news-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;   /* можно 3 / 2, если хочется повыше */
+  object-fit: cover;
+}
+
+/* Контент новости */
+.news-card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* растягиваем, чтобы все карточки были ровные */
+}
+
+.news-card-title {
+  font-size: 18px;
+  margin: 0 0 8px 0;
+}
+
+/* Обрезаем текст, чтобы карточки не раздувались */
+.news-card-excerpt {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;       /* сколько строк оставить */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.mood-quote-slide {
+  flex: 0 0 100%;
+  max-width: 100%;
+  min-height: 340px;          /* было 260px → стало ~+30% */
+  position: relative;
+  color: #fff;
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+/* Карточки историй — тёплый "дневниковый" стиль */
+.story-card {
+  background: #fdf7f2; /* тёплый, не чисто белый */
+  border-radius: 20px;
+  padding: 18px 20px 20px;
+  margin-bottom: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* Эффект "подняться" при наведении */
+.story-card:hover {
+  transform: translateY(-4px);
+  background: #fffaf4;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.15);
+  border-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Верхняя строка: категория + автор */
+.story-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+/* Бейдж категории */
+.story-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
+  background: rgba(255, 113, 91, 0.08); /* мягкий акцентный фон */
+  color: #b2493f;
+}
+
+/* Автор — второстепенный текст */
+.story-author {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Заголовок истории */
+.story-card h3 {
+  font-size: 18px;
+  margin: 4px 0 6px;
+}
+
+/* Короткий текст истории */
+.story-excerpt {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 8px;
+  color: #374151;
+}
+
+/* Ссылка "Читать историю" */
+.story-link {
+  align-self: flex-start;
+  font-size: 13px;
+  font-weight: 500;
+  color: #e05252;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(224, 82, 82, 0.3);
+  padding-bottom: 1px;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.story-link:hover {
+  color: #c63c3c;
+  border-color: rgba(198, 60, 60, 0.8);
+  transform: translateY(-1px);
+}
+
+/* Планшеты и небольшие ноутбуки */
+@media (max-width: 768px) {
+  .news-title {
+    font-size: 16px;
+  }
+}
+
+/* Узкие телефоны */
+@media (max-width: 480px) {
+  .news-title {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* ✅ Добавляем больше воздуха слева/справа в шапке */
+  .site-header .container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .main-nav a {
+    margin-left: 0;
+    margin-right: 16px;
+  }
+
+  .hero,
+  .new-story,
+  .story-page,
+  .auth-page,
+  .about-page {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Все три главные кнопки стоят по одной вертикали слева от контейнера */
+.mood-quote-controls,
+.stories-actions {
+  display: flex;
+  justify-content: flex-start; /* <-- вместо center */
+}
+
+/* Одинаковая "масса" кнопок, но без центрирования */
+.mood-quote-controls .btn-primary,
+.stories-actions .btn-primary,
+.new-story-form .btn-primary {
+  min-width: 230px;   /* можно 220–260, если захочешь шире/уже */
+  text-align: center;
+}
+
+/* Кнопка "Опубликовать историю" тоже прижата к левому краю, как остальные */
+.new-story-form .btn-primary {
+  display: inline-flex;
+  margin: 16px 0 0 0; /* без auto по бокам */
+}

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>LinkStory — истории, которые соединяют людей</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Шрифты -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=PT+Serif:wght@400;700&amp;display=swap"
+  rel="stylesheet">
+<link
+  href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&display=swap"
+  rel="stylesheet">
+
+  <!-- Мои стили -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">LinkStory</a>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О проекте</a>
+      <a href="auth.html">Войти / Регистрация</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="site-main">
+
+  <!-- HERO-БАННЕР С ТЕКСТОМ ПО ЦЕНТРУ -->
+  <section class="hero-banner">
+    <div class="container hero-banner-inner">
+      <h1 class="hero-banner-title">LinkStory</h1>
+      <p class="hero-banner-subtitle">
+        Пространство историй, где люди делятся опытом, ищут решения и поддерживают друг друга.
+      </p>
+    </div>
+  </section>
+
+    <!-- Новости сообщества -->
+  <section class="news-block">
+    <div class="container">
+      <div class="news-header">
+        <h2 class="section-title-fancy">
+    Новости — события сообщества
+  </h2>
+      </div>
+
+
+      <div class="news-list">
+        <!-- Новость 1 -->
+        <article class="news-card">
+          <a href="#" class="news-thumb">
+            <img src="img/marafon.jpg" alt="Новогодний марафон маленьких шагов">
+          </a>
+          <div class="news-content">
+            <h3 class="news-title">
+              Новогодний марафон маленьких шагов
+            </h3>
+            <p class="news-excerpt">
+              С 25 декабря предлагаем выбрать одну маленькую привычку. Например, 5 минут чтения или
+              короткая запись в дневник. В январе можно
+              поделиться опытом в отдельной истории на LinkStory.
+            </p>
+          </div>
+        </article>
+
+        <!-- Новость 2 -->
+        <article class="news-card">
+          <a href="#" class="news-thumb">
+            <img src="img/orig.jpg" alt="Новые категории историй">
+          </a>
+          <div class="news-content">
+            <h3 class="news-title">
+              Новые категории в блоге
+            </h3>
+            <p class="news-excerpt">
+              Добавили категории «Учёба и карьера» и «Здоровье и выгорание», чтобы
+              проще находить близкие по смыслу истории. Скоро появятся подборки
+              самых откликающихся постов по каждой теме.
+            </p>
+          </div>
+        </article>
+
+        <!-- Новость 3 -->
+        <article class="news-card">
+          <a href="#" class="news-thumb">
+            <img src="img/pereezd1.jpeg" alt="Истории про переезд и новый старт">
+          </a>
+          <div class="news-content">
+            <h3 class="news-title">
+              Ищем истории про новый старт
+            </h3>
+            <p class="news-excerpt">
+              Если вы переезжали в другой город или страну, меняли окружение или
+              начинали с нуля — можно анонимно поделиться этим опытом в разделе
+              «Эмиграция и переезд».
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+<!-- СЛАЙДЕР "Цитата настроения" -->
+<section class="mood-quote-banner">
+  <div class="container">
+
+    <div class="mood-quote-slider">
+      <!-- Левая стрелка поверх слайдера -->
+      <button
+        type="button"
+        class="slider-arrow slider-arrow--left"
+        id="mood-quote-prev"
+      >
+        ‹
+      </button>
+
+      <div class="mood-quote-track" id="mood-quote-track">
+  <!-- Слайд 1 -->
+  <article class="mood-quote-slide" data-index="0"
+    style="background-image: url('img/shish.jpg');">
+    <div class="mood-quote-inner">
+      <p class="mood-quote-label">Цитата настроения</p>
+      <blockquote class="mood-quote-text">
+        «Иногда достаточно одной истории, чтобы поверить, что выход есть всегда»
+      </blockquote>
+    </div>
+  </article>
+
+  <!-- Слайд 2 -->
+  <article class="mood-quote-slide" data-index="1"
+    style="background-image: url('img/devushka.jpg');">
+    <div class="mood-quote-inner">
+      <p class="mood-quote-label">Цитата настроения</p>
+      <blockquote class="mood-quote-text">
+        «Тебе не нужно быть идеальной версией себя, чтобы сделать первый шаг»
+      </blockquote>
+    </div>
+  </article>
+
+  <!-- Слайд 3 -->
+  <article class="mood-quote-slide" data-index="2"
+    style="background-image: url('img/tea.jpg');">
+    <div class="mood-quote-inner">
+      <p class="mood-quote-label">Цитата настроения</p>
+      <blockquote class="mood-quote-text">
+        «Порой самое смелое — признать, что ты устал, и позволить себе отдохнуть»
+      </blockquote>
+    </div>
+  </article>
+
+  <!-- Слайд 4 — ноги у камина -->
+  <article class="mood-quote-slide" data-index="3"
+    style="background-image: url('img/nogi.jpg');">
+    <div class="mood-quote-inner">
+      <p class="mood-quote-label">Цитата настроения</p>
+      <blockquote class="mood-quote-text">
+        «Главное — не куда ты идёшь, а кто сидит рядом, пока мир за окном спешит».
+      </blockquote>
+    </div>
+  </article>
+
+  <!-- Слайд 5 — друзья с глинтвейном -->
+  <article class="mood-quote-slide" data-index="4"
+    style="background-image: url('img/relax.jpg');">
+    <div class="mood-quote-inner">
+      <p class="mood-quote-label">Цитата настроения</p>
+      <blockquote class="mood-quote-text">
+        «Лучшая терапия — кружка кофе и люди, которые знают, как ты смеёшься».
+      </blockquote>
+    </div>
+  </article>
+
+  <!-- Слайд 6 — спящий котик -->
+  <article class="mood-quote-slide" data-index="5"
+    style="background-image: url('img/kotikspit.jpg');">
+    <div class="mood-quote-inner">
+      <p class="mood-quote-label">Цитата настроения</p>
+      <blockquote class="mood-quote-text">
+        «Мир не развалится, если ты ляжешь пораньше. Зато, возможно, соберёшься сама».
+      </blockquote>
+    </div>
+  </article>
+
+  <!-- Слайд 7 — олень и северное сияние -->
+  <article class="mood-quote-slide" data-index="6"
+    style="background-image: url('img/siyanie.jpg');">
+    <div class="mood-quote-inner">
+      <p class="mood-quote-label">Цитата настроения</p>
+      <blockquote class="mood-quote-text">
+        «Даже если вокруг ночь, твоему пути всё равно найдётся свет».
+      </blockquote>
+    </div>
+  </article>
+</div>
+
+
+      <!-- Правая стрелка поверх слайдера -->
+      <button
+        type="button"
+        class="slider-arrow slider-arrow--right"
+        id="mood-quote-next-icon"
+      >
+        ›
+      </button>
+    </div>
+
+    <!-- Кнопка под слайдером -->
+    <div class="mood-quote-controls">
+      <button type="button" class="btn-primary" id="mood-quote-next">
+        Сменить настроение
+      </button>
+    </div>
+
+    <!-- ОДИН блок с точками -->
+    <div class="mood-quote-dots" id="mood-quote-dots"></div>
+  </div>
+</section>
+
+<section class="stories-section container">
+  <h2 class="section-title-fancy">
+    Истории — темы, которые нас объединяют
+  </h2>
+
+
+    <!-- Фильтр по темам -->
+    <section class="categories">
+      <div class="categories-filter">
+        <button class="category-btn is-active" data-category="all">Все</button>
+        <button class="category-btn" data-category="relations">Отношения</button>
+        <button class="category-btn" data-category="study-career">Учёба и карьера</button>
+        <button class="category-btn" data-category="relocation">Эмиграция и переезд</button>
+        <button class="category-btn" data-category="goals">Прокрастинация и цели</button>
+        <button class="category-btn" data-category="health">Здоровье и выгорание</button>
+      </div>
+    </section>
+
+    <!-- Лента историй -->
+    <section class="stories">
+      <article class="story-card" data-category="relocation">
+        <div class="story-meta">
+          <span class="story-tag">Эмиграция и переезд</span>
+          <span class="story-author">Автор: Аноним</span>
+        </div>
+        <h3>«Переезд в другую страну и ощущение, что всё началось с нуля»</h3>
+        <p class="story-excerpt">
+          Год назад я переехала в другую страну и ощутила, что все привычные опоры исчезли:
+          друзья, язык, работа. Рассказываю, как постепенно нашла новых людей, рутину и смысл...
+        </p>
+        <a class="story-link" href="post.html">Читать историю</a>
+      </article>
+
+      <article class="story-card" data-category="goals">
+        <div class="story-meta">
+          <span class="story-tag">Прокрастинация и цели</span>
+          <span class="story-author">Автор: Аноним</span>
+        </div>
+        <h3>Как я перестала откладывать учёбу по программированию</h3>
+        <p class="story-excerpt">
+          Полгода я «начинала с понедельника», пока не придумала систему маленьких шагов
+          и нашла людей, которые двигаются к похожим целям. Делюсь тем, что реально сработало...
+        </p>
+        <a class="story-link" href="post_programming.html">Читать историю</a>
+      </article>
+
+      <article class="story-card" data-category="relations">
+        <div class="story-meta">
+          <span class="story-tag">Отношения</span>
+          <span class="story-author">Автор: Аноним</span>
+        </div>
+        <h3>«Когда близкие не понимают твой выбор»</h3>
+        <p class="story-excerpt">
+          Я решила сменить профессию и столкнулась с непониманием семьи.
+          Здесь моя история о том, как я училась отстаивать свои решения и не ссориться с близкими...
+        </p>
+        <a class="story-link" href="post_family_choice.html">Читать историю</a>
+      </article>
+
+       <article class="story-card" data-category="relations">
+  <div class="story-meta">
+    <span class="story-tag">Отношения</span>
+    <span class="story-author">Автор: Аноним</span>
+  </div>
+  <h3>«Когда партнёр не разделяет твои планы»</h3>
+  <p class="story-excerpt">
+    Я решила поменять сферу и уйти в IT, а партнёр считал, что это “детская
+    мечта” и лучше не рисковать. Делюсь, как мы прошли период конфликтов,
+    разговоров о деньгах и страхах, и к какому компромиссу пришли…
+  </p>
+  <a class="story-link" href="post_partner_plans.html">Читать историю</a>
+</article>
+
+<article class="story-card" data-category="study-career">
+  <div class="story-meta">
+    <span class="story-tag">Учёба и карьера</span>
+    <span class="story-author">Автор: LinkStory_user</span>
+  </div>
+  <h3>Как я решилась учиться и строить карьеру “с нуля” после 30</h3>
+  <p class="story-excerpt">
+    Долгое время я думала, что “упустила момент”: новая профессия — это для
+    студентов, а не для тех, у кого уже есть работа и куча обязательств.
+    Рассказываю, как всё-таки решилась пойти учиться и не развалить при этом
+    свою жизнь…
+  </p>
+  <a class="story-link" href="post_career30.html">Читать историю</a>
+</article>
+
+<article class="story-card" data-category="relocation">
+  <div class="story-meta">
+    <span class="story-tag">Эмиграция и переезд</span>
+    <span class="story-author">Автор: Аноним</span>
+  </div>
+  <h3>«Я уехала и вдруг поняла, что хочу обратно»</h3>
+  <p class="story-excerpt">
+    Про эмиграцию часто рассказывают как про успех или провал. У меня получилось
+    что-то посередине: я уехала, столкнулась с одиночеством и спустя год поймала
+    себя на мысли, что не знаю, где теперь мой дом…
+  </p>
+  <a class="story-link" href="post_relocation_back.html">Читать историю</a>
+</article>
+
+<article class="story-card" data-category="goals">
+  <div class="story-meta">
+    <span class="story-tag">Прокрастинация и цели</span>
+    <span class="story-author">Автор: LinkStory_user</span>
+  </div>
+  <h3>Как я перестала ждать «идеального дня» для начала</h3>
+  <p class="story-excerpt">
+    Я годами ждала “нормального периода”, чтобы заняться своим проектом,
+    и параллельно злилась на себя за прокрастинацию. В какой-то момент я поняла,
+    что идеального времени не будет, и изменила подход…
+  </p>
+  <a class="story-link" href="post_ideal_day.html">Читать историю</a>
+</article>
+
+<article class="story-card" data-category="health">
+  <div class="story-meta">
+    <span class="story-tag">Здоровье и выгорание</span>
+    <span class="story-author">Автор: Аноним</span>
+  </div>
+  <h3>Мой первый честный разговор о выгорании</h3>
+  <p class="story-excerpt">
+    Долгое время я думала, что “просто ленюсь” и “нужно взять себя в руки”.
+    А потом заметила, что не радуют даже те вещи, которые раньше давали силы.
+    Рассказываю, с чего началось моё восстановление…
+  </p>
+  <a class="story-link" href="post_burnout_talk.html">Читать историю</a>
+</article>
+
+      <article class="story-card" data-category="health">
+        <div class="story-meta">
+          <span class="story-tag">Здоровье и выгорание</span>
+          <span class="story-author">Автор: Аноним</span>
+        </div>
+        <h3>Моё знакомство с выгоранием</h3>
+        <p class="story-excerpt">
+          Сначала я думала, что просто устала и всё пройдёт после выходных.
+          Но однажды поняла, что не хочу даже любимые дела. Пишу о том, как распознала выгорание
+          и что помогло начать восстанавливаться...
+        </p>
+        <a class="story-link" href="post_burnout_intro.html">Читать историю</a>
+      </article>
+        <div class="stories-actions">
+    <button type="button" class="btn-primary" id="show-all-stories">
+      Показать больше историй
+    </button>
+  </div>
+    </section>
+
+    <!-- Форма публикации новой истории -->
+    <section class="new-story container">
+      <h2>Написать свою историю</h2>
+      <p class="new-story-text">
+        Ты можешь поделиться своей ситуацией анонимно или под именем.
+        Другим людям это может очень помочь.
+      </p>
+
+      <form class="new-story-form" action="#" method="post">
+        <div class="form-row">
+          <label for="story-title">Заголовок истории</label>
+          <input type="text" id="story-title" name="title" placeholder="Например: Как я справилась с переездом" required>
+        </div>
+
+        <div class="form-row">
+          <label for="story-category">Тема / категория</label>
+          <select id="story-category" name="category" required>
+            <option value="">Выберите тему</option>
+            <option value="relations">Отношения</option>
+            <option value="study-career">Учёба и карьера</option>
+            <option value="relocation">Эмиграция и переезд</option>
+            <option value="goals">Прокрастинация и цели</option>
+            <option value="health">Здоровье и выгорание</option>
+          </select>
+        </div>
+
+        <div class="form-row form-row-inline">
+          <label class="checkbox-label">
+            <input type="checkbox" name="anonymous" checked>
+            Публиковать анонимно
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label for="story-author">Имя (если не анонимно, можно псевдоним)</label>
+          <input type="text" id="story-author" name="author" placeholder="Например: Оксана">
+        </div>
+
+        <div class="form-row">
+          <label for="story-text">Текст истории</label>
+          <textarea id="story-text" name="text" rows="6" placeholder="Опиши свою ситуацию, мысли и то, какой поддержки ты ждёшь..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Опубликовать историю</button>
+      </form>
+    </section>
+  </main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2025 LinkStory — истории, которые соединяют людей.</p>
+    <a href="#" class="footer-link footer-link--privacy" id="privacy-link">
+      Политика конфиденциальности
+    </a>
+  </div>
+</footer>
+
+
+  <div class="modal" id="privacy-modal" hidden>
+  <div class="modal-dialog">
+    <button class="modal-close" id="privacy-close">×</button>
+    <div id="privacy-content"></div>
+  </div>
+</div>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
